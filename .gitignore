@@ -1,0 +1,4 @@
+transaction.csv
+last_id.txt
+__pycache__/
+*.pyc
