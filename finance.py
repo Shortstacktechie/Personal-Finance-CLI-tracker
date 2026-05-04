@@ -6,10 +6,8 @@ import sys
 def handle_add(args):
   if args.amount <= 0:
     raise ValueError("Amount must be a positive number.")
-  if ' ' in args.category:
-        raise ValueError("Category must be a single word or enclosed in quotes.")
-  if ' ' in args.note:
-        raise ValueError("Note must be a single word or enclosed in quotes.")
+  
+
   
 
   date = m.date_now() 
